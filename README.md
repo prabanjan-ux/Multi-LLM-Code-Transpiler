@@ -4,7 +4,7 @@ An AI-powered code transpiler that converts Python programs into optimized C++17
 
 Supports both local LLMs (Ollama) and cloud models (Gemini).
 
-![App Screenshot](screenshots/image.png)
+![App Screenshot](screenshot/image.png)
 
 ---
 
